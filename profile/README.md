@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://kweights.github.io/logo.svg" alt="kweights" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kweights.github.io/logo-dark.svg">
+    <img src="https://kweights.github.io/logo.svg" alt="kweights" width="360">
+  </picture>
 </p>
 
 <p align="center"><strong>Load Hugging Face models into Kubernetes and OpenShift AI, verified and ready to serve.</strong></p>
