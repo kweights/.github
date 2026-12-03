@@ -17,7 +17,7 @@ the S3 connections and PVCs of OpenShift AI projects. It picks the right files, 
 model is complete, and tells you what to choose in **Deploy model**.
 
 <p align="center">
-  <img src="kweights-demo.gif" alt="kweights web app: look up a model, import it, verified, deploy settings" width="760">
+  <img src="https://raw.githubusercontent.com/kweights/.github/main/profile/kweights-demo.gif" alt="kweights web app: look up a model, import it, verified, deploy settings" width="760">
 </p>
 
 - **Right files only:** one weight format, one GGUF quantization, the helper files.
